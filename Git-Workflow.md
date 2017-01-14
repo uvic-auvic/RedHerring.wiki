@@ -3,7 +3,7 @@
 To get started, you'll first need to make a fork of the auvic-uvic RedHerring repository.
 Go to the [RedHerring repository](https://github.com/uvic-auvic/RedHerring) and hit the fork button in the top right. You should now have a 'copy' of the entire repo in your own profile. This is where you will do all of your work.
 
-Each Git repo has branches, which are like a different version of code. Think of them like a completely different copy of the code. Each repo has a **master** branch, which is where all the working code should be stored. In the proper git-model, you shouldn't work directly on the master branch, instead you should create a different branch for each issue/section of the code you are working on. 
+Each Git repo has branches, where each branch is a completely separate copy of the code. Each repo has a **master** branch, which is where all the working code should be stored. In the proper git-model, you shouldn't work directly on the master branch, instead you should create a different branch for each issue/section of the code you are working on. 
 
 On your own github fork, there is a button with a little arrow on it under the commits tab which says **branch: master** (middle of the page on the left). Click the button, and there will be a field which says **Find or Create a new branch**. Write any name you want, for example _dev_ and hit enter.
 
