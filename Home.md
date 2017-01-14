@@ -1,0 +1,3 @@
+Welcome to the RedHerring wiki!
+
+To be completed...
