@@ -1,7 +1,7 @@
 # Initial setup
 ## Forking
 To get started, you'll first need to make a fork of the auvic-uvic RedHerring repository.
-Go to the [RedHerring repository](https://github.com/uvic-auvic/RedHerring)and hit the fork button in the top right. You should now have a 'copy' of the entire repo in your own profile. This is where you will do all of your work.
+Go to the [RedHerring repository](https://github.com/uvic-auvic/RedHerring) and hit the fork button in the top right. You should now have a 'copy' of the entire repo in your own profile. This is where you will do all of your work.
 
 Each Git repo has branches, which are like a different version of code. Think of them like a completely different copy of the code. Each repo has a **master** branch, which is where all the working code should be stored. In the proper git-model, you shouldn't work directly on the master branch, instead you should create a different branch for each issue/section of the code you are working on. 
 
@@ -23,7 +23,7 @@ This is an exact copy (or clone) of what is one your github, including the branc
 You are now free to start working on the code.
 
 ## Syncing
-You are probably not the only one working from the original repo (in our case uvic-auvic/RedHerring). So in the time between now and when you initially forked the repo, many changes could have been made to the initial repo. These changes may or may not relate or effect what you are working on, but it is still important to have your code updated with the latest changes to avoid having any conflicts arise when it is time to submit your work. In order to sync your fork, you will need to add the original repo as the upstream branch.
+You are probably not the only one working from the original repo (in our case uvic-auvic/RedHerring). So in the time between now and when you initially forked the repo, many changes could have been made to the initial repo. These changes may or may not relate or effect what you are working on, but it is still important to have your code updated with the latest changes to avoid having any conflicts arise when it is time to submit your work. In order to sync your fork, you will need to add the original repo as an upstream branch.
 
 `git remote add upstream https://github.com/uvic-auvic/RedHerring.git`
 
