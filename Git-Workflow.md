@@ -29,13 +29,11 @@ You are probably not the only one working from the original repo (in our case uv
 
 # After you have finished your work
 ## Syncing
-The previous command added an upstream repo to your remote's list, but hasn't updated. The following 3 commands will update it. This should be run after you have completed all your work, and also periodically to ensure you have the latest code (in the master branch).
+The previous command added an upstream repo to your remote's list, but hasn't actually synced anything yet. The following 3 commands will achieve that. This should be run after you have completed all your work, and also periodically to ensure you have the latest code (in the master branch).
 
 `git fetch upstream`
 
-`git checkout master`
-
-`git merge upstream/master`
+`git merge upstream/master master`
 
 ## Merging
 When you run the above 3 commands, the upstream changes are only implemented in your master branch, not your dev branch. Whenever you want to update your dev branch you should first commit all the work you have already done
