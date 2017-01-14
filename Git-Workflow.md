@@ -57,7 +57,7 @@ After all the conflicts have been resolved, and you have tested your code, push 
 
 `git push origin dev`
 
-The reason we don't want to push the master back is because when you start working on the next issue, you will have to pull (`git fetch`) from the original remote (uvic-auvic, not origin) so it ends up being useless.
+The reason we don't want to push the master back is because when you start working on the next issue, you will have to redo the [syncing section commands](https://github.com/uvic-auvic/RedHerring/wiki/Git-Workflow#syncing-1) so it ends up being useless.
 
 ## Pull Requests
 Pull requests are a git feature where external branches, which originate from the same codebase, can be merged back into the original codebase. This allows for mass code collaboration from third-parties. GitHub has a useful feature which will allow us to review the changes in a pull request and allow the admin to give feedback on the completed work in an iterative process to ensure the new additions will not break anything. 
