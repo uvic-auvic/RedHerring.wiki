@@ -37,7 +37,7 @@ The previous command added an upstream repo to your remote's list, but hasn't up
 
 `git merge upstream/master`
 
-# Merging
+## Merging
 When you run the above 3 commands, the upstream changes are only implemented in your master branch, not your dev branch. Whenever you want to update your dev branch you should first commit all the work you have already done
 
 `git checkout dev`
@@ -52,14 +52,14 @@ Now the part that might cause problems, merging the repo changes with yours. If 
 
 `git rebase -i master`
 
-# Pushing
+## Pushing
 After all the conflicts have been resolved, and you have tested your code, push this branch (dev, **NOT** master) back to your GitHub
 
 `git push origin dev`
 
 The reason we don't want to push the master back is because when you start working on the next issue, you will have to pull (`git fetch`) from the original remote (uvic-auvic, not origin) so it ends up being useless.
 
-# Pull Requests
+## Pull Requests
 Pull requests are a git feature where external branches, which originate from the same codebase, can be merged back into the original codebase. This allows for mass code collaboration from third-parties. GitHub has a useful feature which will allow us to review the changes in a pull request and allow the admin to give feedback on the completed work in an iterative process to ensure the new additions will not break anything. 
 
 
