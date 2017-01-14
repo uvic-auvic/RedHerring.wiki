@@ -42,7 +42,7 @@ When you run the above 2 commands, the upstream changes are only implemented in 
 
 `git add file.c # or whatever files you have been working on`
 
-`git commit -m "Added file.c which does something" # short but succinct commit message detailing your changes` 
+`git commit -m "Added file.c which does something" # short but succinct commit message` 
 
 Now the part that might cause problems, merging the repo changes with yours. If there are any conflicts an editor will open and ask you which of the 2 versions you want to keep. You should generally accept with the _master_ version of code, unless it is something you are working on.
 
