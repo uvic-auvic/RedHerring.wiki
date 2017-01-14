@@ -1,3 +1,3 @@
 Welcome to the RedHerring wiki!
 
-To be completed...
+[How we use Git](https://github.com/uvic-auvic/RedHerring/wiki/Git-Workflow)
