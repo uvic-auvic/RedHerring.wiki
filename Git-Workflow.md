@@ -37,6 +37,7 @@ The previous command added an upstream repo to your remote's list, but hasn't up
 
 `git merge upstream/master`
 
+# Merging
 When you run the above 3 commands, the upstream changes are only implemented in your master branch, not your dev branch. Whenever you want to update your dev branch you should first commit all the work you have already done
 
 `git checkout dev`
@@ -45,8 +46,24 @@ When you run the above 3 commands, the upstream changes are only implemented in 
 
 `git commit -m "Added file.c which does something" # short but succinct commit message detailing your changes` 
 
-Now the part that might cause problems, merging the repo changes with yours. If there are any conflicts an editor will open and ask you which of the 2 versions you want to keep. You should generally go with the _master_ version of code, unless it is something you are working on.
+Now the part that might cause problems, merging the repo changes with yours. If there are any conflicts an editor will open and ask you which of the 2 versions you want to keep. You should generally accept with the _master_ version of code, unless it is something you are working on.
 
 `git checkout dev`
 
-`git rebase master`
+`git rebase -i master`
+
+# Pushing
+After all the conflicts have been resolved, and you have tested your code, push this branch (dev, **NOT** master) back to your GitHub
+
+`git push origin dev`
+
+The reason we don't want to push the master back is because when you start working on the next issue, you will have to pull (`git fetch`) from the original remote (uvic-auvic, not origin) so it ends up being useless.
+
+# Pull Requests
+Pull requests are a git feature where external branches, which originate from the same codebase, can be merged back into the original codebase. This allows for mass code collaboration from third-parties. GitHub has a useful feature which will allow us to review the changes in a pull request and allow the admin to give feedback on the completed work in an iterative process to ensure the new additions will not break anything. 
+
+
+To start a pull request go to the RedHerring repo on your GitHub profile and there should be a green-button which says pull request, next to a note about the changes made on your branch. Hit the button, fill out the form detailing what you did. Make sure in the title you write _Fixes #X_, where X is the issue number from our issues list. Submit the request and wait for a response.
+
+
+If it is accepted, you wont have to do anything else, and the branch will automatically be deleted. If it is not accepted then you will have to make a few more changes to that branch. The Pull Request will automatically be updated with your latest commit/push once you complete it.
