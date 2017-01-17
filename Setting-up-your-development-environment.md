@@ -10,6 +10,7 @@ On Windows you can download either [VirtualBox](https://www.virtualbox.org/wiki/
 
 On OSX, only VirtualBox is available. [VMWare Fusion] (http://www.vmware.com/products/fusion/fusion-evaluation.html)is available but it is not free :(.
 ### Dual-Booting
+For better performance you can install Linux on your computer alongside your regular OS is possible, but it can be a long process. Backup all your data before you try it.
 # Installing ROS
 # Setting up the IDE(QtCreator)
 # Other Useful Applications
