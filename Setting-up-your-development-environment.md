@@ -31,7 +31,7 @@ Open a terminal and navigate to the loaction where your code is downloaded. Exec
 
 Enter your password if it asks and wait for everything to install.
 #Setting up the IDE(QtCreator)
-The IDE we use is called QtCreator. We have found that it integrates well with ROS and other applications (Qt) and is less of a hassle then Eclipse. Install it through apt-get **not** from their website, because apt-get will install a few other essential applications.
+The IDE we use is called QtCreator. We have found that it integrates well with ROS and other applications (Qt) and is less of a hassle then Eclipse. Install it through apt-get **NOT** from their website, because apt-get will install a few other essential applications.
 
 `sudo apt-get install -y qtcreator`
 
@@ -44,7 +44,9 @@ Now after the project has compiled, in the file explorer or another terminal hea
 
 `rm -rf build devel`
 
-Back in QtCreator, under Project
+Back in QtCreator, under Project->Build Settings add the following to the cmake arguments
+
+`-DCATKIN_DEVEL_PREFIX=../devel -DCMAKE_INSTALL_PREFIX=../install`
 
 
 # Other Useful Applications
