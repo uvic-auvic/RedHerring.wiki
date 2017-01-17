@@ -64,4 +64,4 @@ Pull requests are a git feature where external branches, which originate from th
 To start a pull request go to the RedHerring repo on your GitHub profile and there should be a green-button which says pull request, next to a note about the changes made on your branch. Hit the button, fill out the form detailing what you did. Make sure in the title you write _Fixes #X_, where X is the issue number from our issues list. Submit the request and wait for a response.
 
 
-If it is accepted, you wont have to do anything else, and the branch will automatically be deleted. If it is not accepted then you will have to make a few more changes to that branch. The Pull Request will automatically be updated with your latest commit/push once you complete it.
+If it is accepted, you wont have to do anything else except delete the branch it's attached to. If it is not accepted then you will have to make a few more changes to that branch. The Pull Request will automatically be updated with your latest commit/push once you complete it.
