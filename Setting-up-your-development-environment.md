@@ -21,13 +21,24 @@ Follow the Initial Setup instructions on the
 
 
 # Installing ROS
-Open a terminal and navigate to the loaction where your code is downloaded. Execute the ros-setup.sh file in the configuration folder. You may need to execute the execute permission first
+Open a terminal and navigate to the loaction where your code is downloaded. Execute the ros-setup.sh file in the configuration folder. You may need to execute the execute permission first.
+
 `cd <RedHerring-Download-Location>/RedHerring/configuration`
 
 `chmod +x ros-setup.sh`
 
 `./ros-setup.sh`
+
+Enter your password if it asks and wait for everything to install.
 #Setting up the IDE(QtCreator)
+The IDE we use is called QtCreator. We have found that it integrates well with ROS and other applications (Qt) and is less of a hassle then Eclipse. Install it through apt-get **not** from their website, because apt-get will install a few other essential applications.
+
+`sudo apt-get install -y qtcreator`
+
+Open up the application through your terminal by typing `qtcreator`. Open an existing project by selecting
+Open
+
+
 # Other Useful Applications
 ## OpenCV (Standalone)
 ## Gazebo
