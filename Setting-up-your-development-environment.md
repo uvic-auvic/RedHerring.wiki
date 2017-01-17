@@ -11,12 +11,23 @@ On Windows you can download either
 [VMWare Workstation Player](http://www.vmware.com/products/player/playerpro-evaluation.html). Both are free but you may need to sign up for an account for VMWare.
 
 
-On OSX, only VirtualBox is available. [VMWare Fusion] (http://www.vmware.com/products/fusion/fusion-evaluation.html)is available but it is not free :(.
+On OSX, only VirtualBox is available. 
+[VMWare Fusion] (http://www.vmware.com/products/fusion/fusion-evaluation.html)is available but it is not free :(.
 ### Dual-Booting
 For better performance you can install Linux on your computer alongside your regular OS is possible, but it can be a long process. Backup all your data before you try it.
+# Downloading the Code
+Follow the Initial Setup instructions on the 
+[Git-Workflow Page](https://github.com/uvic-auvic/RedHerring/wiki/Git-Workflow)
+
+
 # Installing ROS
-in the RedHerring/ros/configuration folder
-# Setting up the IDE(QtCreator)
+Open a terminal and navigate to the loaction where your code is downloaded. Execute the ros-setup.sh file in the configuration folder. You may need to execute the execute permission first
+`cd <RedHerring-Download-Location>/RedHerring/configuration`
+
+`chmod +x ros-setup.sh`
+
+`./ros-setup.sh`
+#Setting up the IDE(QtCreator)
 # Other Useful Applications
 ## OpenCV (Standalone)
 ## Gazebo
