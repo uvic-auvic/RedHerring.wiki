@@ -19,7 +19,6 @@ For better performance you can install Linux on your computer alongside your reg
 Follow the Initial Setup instructions on the 
 [Git-Workflow Page](https://github.com/uvic-auvic/RedHerring/wiki/Git-Workflow)
 
-
 # Installing ROS
 Open a terminal and navigate to the loaction where your code is downloaded. Execute the ros-setup.sh file in the configuration folder. You may need to execute the execute permission first.
 
