@@ -36,7 +36,7 @@ The IDE we use is called QtCreator. We have found that it integrates well with R
 `sudo apt-get install -y qtcreator`
 
 Open up the application through your terminal by typing `qtcreator`. Open an existing project by selecting
-Open
+Open Existing Project. Navigate to the `RedHerring/ros` directory and selecting the `CMakeLists.txt` file.
 
 
 # Other Useful Applications
