@@ -50,12 +50,16 @@ Now the part that might cause problems, merging the repo changes with yours. If 
 
 `git rebase -i master`
 
+What is happening is that we are rebasing the dev branch with master. This means we are modifying it's history, to make it as though we had been working on master all along.
+
 ## Pushing
-After all the conflicts have been resolved, and you have tested your code, push this branch (dev, **NOT** master) back to your GitHub
+After all the conflicts have been resolved, and you have tested your code, merge with master and push the master branch back to your GitHub, along with the others if you want (I usually just delete them afterwards)
 
-`git push origin dev`
+`git checkout master`
 
-The reason we don't want to push the master back is because when you start working on the next issue, you will have to redo the [syncing section commands](https://github.com/uvic-auvic/RedHerring/wiki/Git-Workflow#syncing-1) so it ends up being useless.
+`git merge dev`
+
+`git push origin`
 
 ## Pull Requests
 Pull requests are a git feature where external branches, which originate from the same codebase, can be merged back into the original codebase. This allows for mass code collaboration from third-parties. GitHub has a useful feature which will allow us to review the changes in a pull request and allow the admin to give feedback on the completed work in an iterative process to ensure the new additions will not break anything. 
