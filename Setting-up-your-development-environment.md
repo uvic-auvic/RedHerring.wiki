@@ -22,9 +22,9 @@ Open a terminal and navigate to the loaction where your code is downloaded. Exec
 
 `cd <RedHerring-Download-Location>/RedHerring/configuration`
 
-`chmod +x ros-setup.sh`
+`chmod +x setup.sh`
 
-`./ros-setup.sh`
+`./setup.sh`
 
 Enter your password if it asks and wait for everything to install.
 #Setting up the IDE(QtCreator)
