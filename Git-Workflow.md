@@ -50,7 +50,7 @@ Now the part that might cause problems, merging the repo changes with yours. If 
 
 `git rebase -i master`
 
-What is happening is that we are rebasing the dev branch with master. This means we are modifying it's history, to make it as though we had been working on master all along.
+What is happening is that we are rebasing the dev branch with master. This means we are modifying it's history, to make it look like we had been working on master all along.
 
 ## Pushing
 After all the conflicts have been resolved, and you have tested your code, merge with master and push the master branch back to your GitHub, along with the others if you want (I usually just delete them afterwards)
