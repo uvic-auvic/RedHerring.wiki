@@ -2,7 +2,7 @@
 
 This repository contains the code that will be run on RedHerring, AUVic's Autonomous Underwater Vehicle (AUV)!
 
-![RedHerring](/wiki/images/redherring.jpg?raw=true "RedHerring")
+![RedHerring](https://github.com/uvic-auvic/RedHerring/wiki/images/redherring.jpg?raw=true "RedHerring")
 
 ## Getting Started
 To get started developing for this project, follow the instructions below
