@@ -13,6 +13,6 @@ To get started developing for this project, follow the instructions below
 
 ## System Design
 
-![RedHerringSD](/wiki/images/rh-system-design.png?raw=true "SysDesign")
+![RedHerringSD](https://github.com/uvic-auvic/RedHerring/blob/master/wiki/images/rh-system-design.png?raw=true "SysDesign")
 
 ## External Links
