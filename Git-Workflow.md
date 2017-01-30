@@ -48,7 +48,7 @@ Now the part that might cause problems, merging the repo changes with yours. If 
 
 `git checkout dev`
 
-`git rebase -i master`
+`git rebase master`
 
 What is happening is that we are rebasing the dev branch with master. This means we are modifying it's history, to make it look like we had been working on master all along.
 
@@ -69,3 +69,23 @@ To start a pull request go to the RedHerring repo on your GitHub profile and the
 
 
 If it is accepted, you wont have to do anything else except delete the branch it's attached to. If it is not accepted then you will have to make a few more changes to that branch. The Pull Request will automatically be updated with your latest commit/push once you complete it.
+
+
+## Post Pull Request
+After your pull request has been accepted, and merging has gone through it is time to update your fork with the main repository(fast-forwarding).
+
+`git fetch upstream`
+
+`git checkout master`
+
+`git merge upstream/master master`
+
+If you want to update any of your branches you should rebase them off of master (because they are based off of master)
+
+`git checkout dev # or replace dev with any branch-name`
+
+`git rebase master`
+
+All your branches should be up to date, now update your Github repository.
+
+`git push origin` 
