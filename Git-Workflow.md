@@ -72,7 +72,7 @@ If it is accepted, you wont have to do anything else except delete the branch it
 
 
 ## Post Pull Request
-After your pull request has been accepted, and merging has gone through it is time to update your fork with the main repository(fast-forwarding).
+After your pull request has been accepted, and merging has gone through it is time to update your fork with the main repository (fast-forwarding).
 
 `git fetch upstream`
 
