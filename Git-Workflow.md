@@ -89,3 +89,9 @@ If you want to update any of your branches you should rebase them off of master 
 All your branches should be up to date, now update your Github repository.
 
 `git push origin` 
+
+or if you only want to push certain branches
+
+`git push origin master`
+
+`git push origin dev`
