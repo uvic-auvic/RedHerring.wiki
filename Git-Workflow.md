@@ -95,3 +95,12 @@ or if you only want to push certain branches
 `git push origin master`
 
 `git push origin dev`
+
+# Misc
+## useful Git commands
+In case git keeps pestering you about your CMakeLists.txt file run this
+`git update-index --assume-unchanged CMakeLists.txt`
+
+to undo
+
+`git update-index --no-assume-unchanged CMakeLists.txt`
