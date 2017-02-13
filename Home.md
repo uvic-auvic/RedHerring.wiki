@@ -33,4 +33,9 @@ To get started developing for this project, follow the instructions below
 
 ### [Super Computers] (https://github.com/uvic-auvic/RedHerring/wiki/Super-Computers)
 
+### [The GUI] (https://github.com/uvic-auvic/RedHerring/wiki/Graphical-User-Interface)
+
+## Miscellaneous
+
+
 ## External Links
