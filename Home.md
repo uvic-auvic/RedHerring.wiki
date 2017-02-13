@@ -15,4 +15,21 @@ To get started developing for this project, follow the instructions below
 
 ![RedHerringSD](https://github.com/uvic-auvic/RedHerring/blob/master/wiki/images/rh-system-design.png?raw=true "SysDesign")
 
+## System Components
+
+### ROS
+
+### OpenCV
+
+### Final Robot Computers
+
+### Network Configuration
+
+### Control System
+
+### AI
+
+###Simulated Environments
+
+### Super Computers
 ## External Links
