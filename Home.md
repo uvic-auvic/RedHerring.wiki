@@ -19,17 +19,18 @@ To get started developing for this project, follow the instructions below
 
 ### [ROS] (https://github.com/uvic-auvic/RedHerring/wiki/Robotic-Operating-System)
 
-### OpenCV
+### [OpenCV] (https://github.com/uvic-auvic/RedHerring/wiki/OpenCV)
 
-### Final Robot Computers
+### [Final Robot Computers] (https://github.com/uvic-auvic/RedHerring/wiki/Final-Robot-Computers)
 
-### Network Configuration
+### [Network Configuration] (https://github.com/uvic-auvic/RedHerring/wiki/Network-Configuration)
 
-### Control System
+### [Control System] (https://github.com/uvic-auvic/RedHerring/wiki/Control-System)
 
-### AI
+### [AI] (https://github.com/uvic-auvic/RedHerring/wiki/Artificial-Intelligence)
 
-###Simulated Environments
+### [Simulated Environments] (https://github.com/uvic-auvic/RedHerring/wiki/Simulated-Environments)
 
-### Super Computers
+### [Super Computers] (https://github.com/uvic-auvic/RedHerring/wiki/Super-Computers)
+
 ## External Links
