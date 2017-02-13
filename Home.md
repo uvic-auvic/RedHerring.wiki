@@ -27,7 +27,7 @@ To get started developing for this project, follow the instructions below
 
 ### [Control System] (https://github.com/uvic-auvic/RedHerring/wiki/Control-System)
 
-### [AI] (https://github.com/uvic-auvic/RedHerring/wiki/Artificial-Intelligence)
+### [Artificial Intelligence] (https://github.com/uvic-auvic/RedHerring/wiki/Artificial-Intelligence)
 
 ### [Simulated Environments] (https://github.com/uvic-auvic/RedHerring/wiki/Simulated-Environments)
 
