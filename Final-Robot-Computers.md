@@ -1,5 +1,5 @@
 # Single Board Computers
 
-# Raspberry Pi
+## Raspberry Pi
 
-# ODROID
+## ODROID
