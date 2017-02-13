@@ -17,7 +17,7 @@ To get started developing for this project, follow the instructions below
 
 ## System Components
 
-### ROS
+### [ROS] (https://github.com/uvic-auvic/RedHerring/wiki/Robotic-Operating-System)
 
 ### OpenCV
 
