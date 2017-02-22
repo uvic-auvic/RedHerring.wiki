@@ -33,7 +33,7 @@ The previous command added an upstream repo to your remote's list, but hasn't ac
 
 `git fetch upstream`
 
-`git merge upstream/master master`
+`git rebase upstream/master master`
 
 ## Merging
 When you run the above 2 commands, the upstream changes are only implemented in your master branch, not your dev branch. Whenever you want to update your dev branch you should first commit all the work you have already done
