@@ -78,7 +78,7 @@ After your pull request has been accepted, and merging has gone through it is ti
 
 `git checkout master`
 
-`git merge upstream/master master`
+`git rebase upstream/master master`
 
 If you want to update any of your branches you should rebase them off of master (because they are based off of master)
 
