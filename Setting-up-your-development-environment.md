@@ -27,8 +27,8 @@ Open a terminal and navigate to the loaction where your code is downloaded. Exec
 `./setup.sh`
 
 Enter your password if it asks and wait for everything to install.
-#Setting up the IDE(QtCreator)
-The IDE we use is called QtCreator. We have found that it integrates well with ROS and other applications (Qt) and is less of a hassle then Eclipse. Install it through apt-get **NOT** from their website, because apt-get will install a few other essential applications.
+#Setting up the IDE (QtCreator)
+The IDE we use is called QtCreator. We have found that it integrates well with ROS and other applications (Qt) and is less of a hassle then Eclipse. Install it through apt-get **NOT** from their website, because apt-get will configure a few of the dependencies.
 
 `sudo apt-get install -y qtcreator`
 
