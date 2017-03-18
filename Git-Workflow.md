@@ -106,7 +106,7 @@ to undo
 
 `git update-index --no-assume-unchanged CMakeLists.txt`
 
-## Updated Gazebo_Models
+## Update Gazebo_Models
 We have our Gazebo models, in another repo, which is also listed as a submodule in RedHerring. When you clone RedHerring, you won't by default clone Gazebo_Models.
 
 To clone:
