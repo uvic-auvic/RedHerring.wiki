@@ -16,6 +16,12 @@ and run the following git command to download/clone the repo to your machine.
 
 `git clone https://github.com/<YOURUSERNAME>/RedHerring.git`
 
+NB: This will not clone the Gazebo_model (but will made the directory for you). To clone Gazebo_models, either 
+run the commands in the misc section or use the following in place of the above command.
+
+`git clone --recursive https://github.com/<YOURUSERNAME>/RedHerring.git`
+
+
 This is an exact copy (or clone) of what is one your github, including the branches. Because we don't want to work on master we're going to change the current working branch from master to dev (or whatever name you have it).
 
 `git checkout dev`
