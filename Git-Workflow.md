@@ -114,3 +114,11 @@ To clone:
 `cd RedHerring/ros/src`
 
 `git submodule update --init Gazebo_models`
+
+To update:
+
+`cd RedHerring/ros/src/Gazebo_models`
+
+`git checkout master && git pull`
+
+`cd .. && git commit -m "Updated submodule to latest commit"`
