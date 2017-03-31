@@ -17,23 +17,23 @@ To get started developing for this project, follow the instructions below
 
 ## System Components
 
-### [ROS] (https://github.com/uvic-auvic/RedHerring/wiki/Robotic-Operating-System)
+### [ROS](https://github.com/uvic-auvic/RedHerring/wiki/Robotic-Operating-System)
 
-### [OpenCV] (https://github.com/uvic-auvic/RedHerring/wiki/OpenCV)
+### [OpenCV](https://github.com/uvic-auvic/RedHerring/wiki/OpenCV)
 
-### [Final Robot Computers] (https://github.com/uvic-auvic/RedHerring/wiki/Final-Robot-Computers)
+### [Final Robot Computers](https://github.com/uvic-auvic/RedHerring/wiki/Final-Robot-Computers)
 
-### [Network Configuration] (https://github.com/uvic-auvic/RedHerring/wiki/Network-Configuration)
+### [Network Configuration](https://github.com/uvic-auvic/RedHerring/wiki/Network-Configuration)
 
-### [Control System] (https://github.com/uvic-auvic/RedHerring/wiki/Control-System)
+### [Control System](https://github.com/uvic-auvic/RedHerring/wiki/Control-System)
 
-### [Artificial Intelligence] (https://github.com/uvic-auvic/RedHerring/wiki/Artificial-Intelligence)
+### [Artificial Intelligence](https://github.com/uvic-auvic/RedHerring/wiki/Artificial-Intelligence)
 
-### [Simulated Environments] (https://github.com/uvic-auvic/RedHerring/wiki/Simulated-Environments)
+### [Simulated Environments](https://github.com/uvic-auvic/RedHerring/wiki/Simulated-Environments)
 
-### [Super Computers] (https://github.com/uvic-auvic/RedHerring/wiki/Super-Computers)
+### [Super Computers](https://github.com/uvic-auvic/RedHerring/wiki/Super-Computers)
 
-### [The GUI] (https://github.com/uvic-auvic/RedHerring/wiki/Graphical-User-Interface)
+### [The GUI](https://github.com/uvic-auvic/RedHerring/wiki/Graphical-User-Interface)
 
 ## Miscellaneous
 
